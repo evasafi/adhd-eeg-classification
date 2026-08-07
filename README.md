@@ -62,6 +62,11 @@ Band power computed using Welch's method (`nperseg=256`), which is more stable t
 - **Evaluation:** Stratified 5-fold cross-validation
 - **Out-of-fold predictions** used for confusion matrices and ROC curves to avoid data leakage
 
+### 4. Explainability (`04_xai.ipynb`)
+- SHAP analysis: force plots, summary plots, individual prediction explanations
+- Feature importance validation across the model ensemble
+- MNE topographic maps of important features overlaid on brain anatomy
+
 ---
 
 ## Results
