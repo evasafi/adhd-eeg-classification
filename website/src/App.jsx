@@ -522,7 +522,7 @@ export default function App() {
           <div className="footer-links">
             <a href="https://github.com/evasafi/adhd-eeg-classification" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://github.com/evasafi" target="_blank" rel="noopener noreferrer">Portfolio</a>
-            <a href="https://www.linkedin.com/in/eva-safi-467403272/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/eva-s-2b4609440/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
       </footer>
