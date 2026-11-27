@@ -144,6 +144,7 @@ adhd-eeg-classification/
 - **No artifact removal.** Eye blinks, muscle artifacts, and electrode drift were not removed. A production pipeline would use ICA or autoreject.
 - **Single dataset.** Generalization to other recording setups, age ranges, or clinical populations is untested.
 - **Subject-level features only.** Time-windowed or connectivity-based features could potentially improve performance.
+- **Explanations use a full-data fit.** SHAP values come from a Random Forest fitted on all 121 subjects, not from the cross-validation folds, so the feature rankings describe this fit and are not a held-out estimate.
 - **Not for clinical use.** This is a research/educational project, not a diagnostic tool.
 
 ---
